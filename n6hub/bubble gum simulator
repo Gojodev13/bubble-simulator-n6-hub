@@ -1,0 +1,208 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local N6_BUBBLE = Instance.new("ScreenGui")
+local Main = Instance.new("Frame")
+local options = Instance.new("Frame")
+local exit = Instance.new("TextButton")
+local UIAspectRatioConstraint = Instance.new("UIAspectRatioConstraint")
+local Hubsname = Instance.new("TextLabel")
+local UIAspectRatioConstraint_2 = Instance.new("UIAspectRatioConstraint")
+local UIAspectRatioConstraint_3 = Instance.new("UIAspectRatioConstraint")
+local UICorner = Instance.new("UICorner")
+local selections = Instance.new("Frame")
+local farm = Instance.new("TextButton")
+local UIAspectRatioConstraint_4 = Instance.new("UIAspectRatioConstraint")
+local UIAspectRatioConstraint_5 = Instance.new("UIAspectRatioConstraint")
+local UIAspectRatioConstraint_6 = Instance.new("UIAspectRatioConstraint")
+local exp = Instance.new("Frame")
+local UICorner_2 = Instance.new("UICorner")
+local UIAspectRatioConstraint_7 = Instance.new("UIAspectRatioConstraint")
+local farmbtn = Instance.new("TextButton")
+local UICorner_3 = Instance.new("UICorner")
+local UIAspectRatioConstraint_8 = Instance.new("UIAspectRatioConstraint")
+local openbtn = Instance.new("ImageButton")
+local UICorner_4 = Instance.new("UICorner")
+local UIAspectRatioConstraint_9 = Instance.new("UIAspectRatioConstraint")
+
+--Properties:
+
+N6_BUBBLE.Name = "N6_BUBBLE"
+N6_BUBBLE.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+N6_BUBBLE.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+Main.Name = "Main"
+Main.Parent = N6_BUBBLE
+Main.BackgroundColor3 = Color3.fromRGB(22, 22, 22)
+Main.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Main.BorderSizePixel = 0
+Main.Position = UDim2.new(0.258524984, 0, 0.223622054, 0)
+Main.Size = UDim2.new(0.482950032, 0, 0.551181078, 0)
+Main.Active = true
+Main.Draggable = true
+
+options.Name = "options"
+options.Parent = Main
+options.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+options.BackgroundTransparency = 1.000
+options.BorderColor3 = Color3.fromRGB(0, 0, 0)
+options.BorderSizePixel = 0
+options.Size = UDim2.new(1.00000012, 0, 0.165714294, 0)
+
+exit.Name = "exit"
+exit.Parent = options
+exit.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+exit.BackgroundTransparency = 1.000
+exit.BorderColor3 = Color3.fromRGB(0, 0, 0)
+exit.BorderSizePixel = 0
+exit.Position = UDim2.new(0.917898178, 0, 0.120689653, 0)
+exit.Size = UDim2.new(0.0640394166, 0, 0.655172467, 0)
+exit.Font = Enum.Font.FredokaOne
+exit.Text = "X"
+exit.TextColor3 = Color3.fromRGB(180, 180, 180)
+exit.TextScaled = true
+exit.TextSize = 14.000
+exit.TextWrapped = true
+
+UIAspectRatioConstraint.Parent = exit
+UIAspectRatioConstraint.AspectRatio = 1.026
+
+Hubsname.Name = "Hubsname"
+Hubsname.Parent = options
+Hubsname.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Hubsname.BackgroundTransparency = 1.000
+Hubsname.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Hubsname.BorderSizePixel = 0
+Hubsname.Position = UDim2.new(0, 0, 0.120689653, 0)
+Hubsname.Size = UDim2.new(0.279146165, 0, 0.534482777, 0)
+Hubsname.Font = Enum.Font.Unknown
+Hubsname.Text = "N6 Hub"
+Hubsname.TextColor3 = Color3.fromRGB(255, 255, 255)
+Hubsname.TextScaled = true
+Hubsname.TextSize = 14.000
+Hubsname.TextWrapped = true
+
+UIAspectRatioConstraint_2.Parent = Hubsname
+UIAspectRatioConstraint_2.AspectRatio = 5.484
+
+UIAspectRatioConstraint_3.Parent = options
+UIAspectRatioConstraint_3.AspectRatio = 10.500
+
+UICorner.Parent = Main
+
+selections.Name = "selections"
+selections.Parent = Main
+selections.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+selections.BackgroundTransparency = 1.000
+selections.BorderColor3 = Color3.fromRGB(0, 0, 0)
+selections.BorderSizePixel = 0
+selections.Position = UDim2.new(0.0131362891, 0, 0.18571429, 0)
+selections.Size = UDim2.new(0.247947484, 0, 0.782857239, 0)
+
+farm.Name = "farm"
+farm.Parent = selections
+farm.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+farm.BackgroundTransparency = 1.000
+farm.BorderColor3 = Color3.fromRGB(0, 0, 0)
+farm.BorderSizePixel = 0
+farm.Position = UDim2.new(0, 0, 0.0291970801, 0)
+farm.Size = UDim2.new(1, 0, 0.131386861, 0)
+farm.Font = Enum.Font.SourceSansBold
+farm.Text = "التجميع"
+farm.TextColor3 = Color3.fromRGB(255, 255, 255)
+farm.TextScaled = true
+farm.TextSize = 14.000
+farm.TextWrapped = true
+
+UIAspectRatioConstraint_4.Parent = farm
+UIAspectRatioConstraint_4.AspectRatio = 4.194
+
+UIAspectRatioConstraint_5.Parent = selections
+UIAspectRatioConstraint_5.AspectRatio = 0.551
+
+UIAspectRatioConstraint_6.Parent = Main
+UIAspectRatioConstraint_6.AspectRatio = 1.740
+
+exp.Name = "exp"
+exp.Parent = Main
+exp.BackgroundColor3 = Color3.fromRGB(49, 49, 49)
+exp.BorderColor3 = Color3.fromRGB(0, 0, 0)
+exp.BorderSizePixel = 0
+exp.Position = UDim2.new(0.366174042, 0, 0.18571429, 0)
+exp.Size = UDim2.new(0.615763605, 0, 0.782857239, 0)
+
+UICorner_2.Parent = exp
+
+UIAspectRatioConstraint_7.Parent = exp
+UIAspectRatioConstraint_7.AspectRatio = 1.369
+
+farmbtn.Name = "farmbtn"
+farmbtn.Parent = exp
+farmbtn.BackgroundColor3 = Color3.fromRGB(63, 63, 63)
+farmbtn.BorderColor3 = Color3.fromRGB(0, 0, 0)
+farmbtn.BorderSizePixel = 0
+farmbtn.Position = UDim2.new(0.042539712, 0, 0.0693430677, 0)
+farmbtn.Size = UDim2.new(0.870885432, 0, 0.195997477, 0)
+farmbtn.Font = Enum.Font.SourceSans
+farmbtn.Text = "تجميع الفقاعات"
+farmbtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+farmbtn.TextScaled = true
+farmbtn.TextSize = 14.000
+farmbtn.TextWrapped = true
+farmbtn.Visible = false
+
+UICorner_3.Parent = farmbtn
+
+UIAspectRatioConstraint_8.Parent = farmbtn
+UIAspectRatioConstraint_8.AspectRatio = 6.081
+
+openbtn.Name = "openbtn"
+openbtn.Parent = N6_BUBBLE
+openbtn.BackgroundColor3 = Color3.fromRGB(61, 61, 61)
+openbtn.BorderColor3 = Color3.fromRGB(0, 0, 0)
+openbtn.BorderSizePixel = 0
+openbtn.Position = UDim2.new(0.0935765281, 0, 0.234645665, 0)
+openbtn.Size = UDim2.new(0.0785091221, 0, 0.14330709, 0)
+openbtn.Image = "rbxassetid://108619032663634"
+
+UICorner_4.Parent = openbtn
+
+UIAspectRatioConstraint_9.Parent = openbtn
+UIAspectRatioConstraint_9.AspectRatio = 1.088
+
+local farming = false
+
+farmbtn.MouseButton1Click:Connect(function()
+	farming = not farming -- Toggle on/off
+	if farming then
+		farmbtn.Text = "إيقاف التجميع" -- "Stop Farming"
+	else
+		farmbtn.Text = "تجميع الفقاعات" -- "Start Farming"
+	end
+
+	while farming do
+		local args = {
+			"BlowBubble"
+		}
+		game:GetService("ReplicatedStorage"):WaitForChild("Shared"):WaitForChild("Framework"):WaitForChild("Network"):WaitForChild("Remote"):WaitForChild("RemoteEvent"):FireServer(unpack(args))
+		task.wait(0.1)
+	end
+end)
+
+exit.MouseButton1Click:Connect(function()
+	Main.Visible = false
+end)
+
+openbtn.Active = true
+openbtn.Draggable = true
+openbtn.MouseButton1Click:Connect(function()
+	if Main.Visible == false then
+		Main.Visible = true
+	end
+end)
+
+farm.MouseButton1Click:Connect(function()
+	farmbtn.Visible = true
+end)
